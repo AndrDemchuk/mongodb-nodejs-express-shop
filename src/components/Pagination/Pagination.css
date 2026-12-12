@@ -1,0 +1,58 @@
+/* Mobile first: base styles are for phones, wider screens are in min-width queries */
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 95%;
+  margin: 2rem auto;
+}
+
+.pagination__button {
+  font: inherit;
+  /* At least 44x44px so buttons are easy to tap on a phone */
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #6200ff;
+  background: white;
+  color: #6200ff;
+  cursor: pointer;
+}
+
+/* Only colors change on hover/active, so the buttons never shift the layout */
+.pagination__button:active:not(:disabled) {
+  background: #6200ff;
+  color: white;
+}
+
+@media (hover: hover) {
+  .pagination__button:hover:not(:disabled) {
+    background: #6200ff;
+    color: white;
+  }
+}
+
+.pagination__button:focus-visible {
+  outline: 2px solid #f84d8e;
+  outline-offset: 2px;
+}
+
+.pagination__button--active {
+  background: #6200ff;
+  color: white;
+  cursor: default;
+}
+
+.pagination__button:disabled {
+  border-color: #ccc;
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Same width as the products list on tablets and desktops */
+@media (min-width: 768px) {
+  .pagination {
+    width: 80%;
+  }
+}
