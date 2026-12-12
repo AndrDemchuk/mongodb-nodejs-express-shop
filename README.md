@@ -1,4 +1,4 @@
-# MongoDB React Node Shop
+# MongoDB Node.js Express.js Shop
 
 A manually coded learning project: an online shop with a **React** frontend, a **Node.js + Express** backend and data stored in **MongoDB Atlas**.
 
